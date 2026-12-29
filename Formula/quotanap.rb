@@ -1,25 +1,25 @@
 class Quotanap < Formula
   desc "Quota-aware checkpoint-and-sleep supervisor for Antigravity CLI (agy)"
   homepage "https://github.com/oranmcclintock/quotanap"
-  version "0.5.0"
+  version "0.5.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/oranmcclintock/quotanap/releases/download/v0.5.0/quotanap-aarch64-apple-darwin.tar.xz"
-      sha256 "b1af8904f59b911e5e4515c5a63cbac891c16e7351f6635419b0ad57f6206b7c"
+      url "https://github.com/oranmcclintock/quotanap/releases/download/v0.5.1/quotanap-aarch64-apple-darwin.tar.xz"
+      sha256 "f09d2090cabbbdb01c414a31554d9e1e73d6cce60e9504a8738fd76dc5f77e86"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/oranmcclintock/quotanap/releases/download/v0.5.0/quotanap-x86_64-apple-darwin.tar.xz"
-      sha256 "c12e664921304c18f6c33409415c02c9a55179c1a7e6b302e6486d7dd2d358fa"
+      url "https://github.com/oranmcclintock/quotanap/releases/download/v0.5.1/quotanap-x86_64-apple-darwin.tar.xz"
+      sha256 "6c7f0aaa81c044c43e852dd34f8429431f68d044a840cb69d2aac24ebcc7536c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/oranmcclintock/quotanap/releases/download/v0.5.0/quotanap-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "8087bc2117b06870325eaae18a08586a267f48ef914822efe70cf42feb7fd261"
+      url "https://github.com/oranmcclintock/quotanap/releases/download/v0.5.1/quotanap-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "8dcf2bb82c33162074c8f0d10f8b5151d4f20c5c6a0dbeb0a1b7624bb6a77665"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/oranmcclintock/quotanap/releases/download/v0.5.0/quotanap-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "4d4f822706eee0f47030fa820640fb55c3650114ed5ff7d154237da375fd7bf1"
+      url "https://github.com/oranmcclintock/quotanap/releases/download/v0.5.1/quotanap-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e7b7288d1f8af227b4f2a2a3340fe80b7b0268da56a09978cd7c46526c4a3df9"
     end
   end
   license "MIT"
